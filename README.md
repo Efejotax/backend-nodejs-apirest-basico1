@@ -19,7 +19,7 @@ npm install mysql2
 npm install cors
 npm install jsonwebtoken
 npm install bcryptjs
-npm install axios
+npm install axios --> solo instalar en el backend si conectamos con una APi externa
 npm install dotenv
 npm install --save-dev nodemon
 
